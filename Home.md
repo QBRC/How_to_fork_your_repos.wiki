@@ -1,10 +1,11 @@
 # Welcome
-The purpose of the QBRC Github page is to:
+The purpose of the QBRC GitHub page is to:
 
 1. Publicize the QRBC group as a team.
 2. Provide a central place for new and old team members to browse through all our tools, and promote internal collaborations.
 3. Record keeping for all in-house algorithms and tools.
-# Repo forking steps
+
+# How to Fork Your Repos
 You are invited to fork your finished or WIP (working-in-progress) repo here in the QBRC page. To do this, you will need to follow a few steps.
 
 A bot is already set up to automatically keep your forked repo in QBRC up-to-date with your personal copy.
